@@ -1,0 +1,16 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular Background -->
+  <circle cx="100" cy="100" r="90" fill="black" />
+  
+  <!-- Green Swoosh/Arrow -->
+  <path d="M60 80C80 60 140 60 160 100C140 120 80 120 60 100" stroke="#8BC34A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M150 90L165 100L150 110" fill="#8BC34A" />
+  
+  <!-- Red/Orange Swoosh/Arrow -->
+  <path d="M40 100C60 140 120 140 140 120C120 100 60 100 40 120" stroke="#FF5722" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M35 110L20 120L35 130" fill="#FF5722" />
+  
+  <!-- Text Placeholder (Stylized M) -->
+  <text x="50%" y="165" dominant-baseline="middle" text-anchor="middle" font-family="Poppins, Arial" font-size="24" fill="white" font-weight="bold">MSTELECOM</text>
+  <text x="50%" y="185" dominant-baseline="middle" text-anchor="middle" font-family="Poppins, Arial" font-size="12" fill="white" letter-spacing="2">TODOS CONECTADOS</text>
+</svg>
